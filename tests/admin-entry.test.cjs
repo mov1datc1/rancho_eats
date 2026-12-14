@@ -8,6 +8,8 @@ test('admin aliases and trailing slash always resolve to administration before A
  assert.deepEqual(m.exports.resolveAppRoute('/administrador'),{canonical:'/administrador',redirect:false,kind:'app'});
  assert.equal(m.exports.resolveAppRoute('/').kind,'landing');
  assert.equal(m.exports.resolveAppRoute('/unknown').kind,'missing');
+ assert.deepEqual(m.exports.resolveAppRoute('/soporte'),{canonical:'/soporte',redirect:false,kind:'support'});
+ for(const path of ['/ayuda','/support','/soporte/'])assert.deepEqual(m.exports.resolveAppRoute(path),{canonical:'/soporte',redirect:true,kind:'support'});
  for(const path of ['/restaurantes','/pruebas','/repartidor','/privacy','/aviso-privacidad','/delete-account'])assert.equal(m.exports.resolveAppRoute(path).kind,'app');
  const config=JSON.parse(fs.readFileSync('vercel.json','utf8'));
  assert.equal(config.redirects.find(r=>r.source==='/administracion').destination,'/administrador');

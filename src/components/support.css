@@ -1,0 +1,47 @@
+.support-page{--sp-green:#2d8b7a;--sp-green-dark:#1e6b5a;--sp-ink:#1e293b;--sp-muted:#68726f;--sp-cream:#fcfaf5;--sp-line:#e3e6dc;min-height:100vh;background:var(--sp-cream);color:var(--sp-ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.6}
+.support-page *{box-sizing:border-box}.support-page :is(h1,h2,p){margin:0}.support-page a{color:inherit;text-decoration:none}
+.support-page :is(a,summary):focus-visible{outline:3px solid #b7823b;outline-offset:4px;border-radius:6px}
+.sp-container{width:min(880px,calc(100% - 40px));margin-inline:auto}
+.sp-header{border-bottom:1px solid var(--sp-line);background:rgba(252,250,245,.92);position:sticky;top:0;z-index:5;backdrop-filter:blur(8px)}
+.sp-header-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+.sp-brand{position:relative;display:block;width:116px;height:42px;overflow:hidden;flex-shrink:0}
+.sp-brand>img{position:absolute;display:block;width:230px;height:230px;max-width:none;left:-39px;top:-129px}
+.sp-back{font-size:14px;font-weight:600;color:var(--sp-green-dark)}
+.sp-hero{padding:56px 0 28px}
+.sp-eyebrow{display:block;font-size:11px;font-weight:750;letter-spacing:1.8px;color:var(--sp-green)}
+.sp-hero h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-1.2px;margin-top:10px}
+.sp-hero h1 em,.sp-group h2 em{font-style:italic;color:var(--sp-green)}
+.sp-hero p{margin-top:16px;max-width:600px;color:var(--sp-muted);font-size:17px}
+.sp-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.sp-card{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;row-gap:12px;padding:20px;border:1px solid var(--sp-line);border-radius:18px;background:#fff;transition:transform .15s ease,box-shadow .15s ease}
+.sp-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(30,41,59,.08)}
+.sp-card-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#eef6f3;color:var(--sp-green-dark)}
+.sp-card-body{display:flex;flex-direction:column;min-width:0}
+.sp-card-body strong{font-size:17px}.sp-card-body span{font-weight:600;overflow-wrap:anywhere}.sp-card-body small{color:var(--sp-muted);font-size:13.5px;margin-top:4px}
+.sp-card-cta{grid-column:1/-1;justify-self:start;font-size:14px;font-weight:700;color:var(--sp-green-dark)}
+.support-page .sp-card-primary{background:var(--sp-green-dark);border-color:var(--sp-green-dark);color:#fff}
+.sp-card-primary .sp-card-icon{background:rgba(255,255,255,.14);color:#fff}
+.sp-card-primary .sp-card-body small{color:rgba(255,255,255,.78)}
+.sp-card-primary .sp-card-cta{background:#fff;color:var(--sp-green-dark);padding:8px 16px;border-radius:999px}
+.sp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 8px}
+.sp-jump a{padding:8px 14px;border:1px solid var(--sp-line);border-radius:999px;background:#fff;font-size:14px;font-weight:600}
+.sp-jump a:hover{border-color:var(--sp-green);color:var(--sp-green-dark)}
+.sp-group{padding:30px 0;border-bottom:1px solid var(--sp-line);scroll-margin-top:84px}
+.sp-group:last-of-type{border-bottom:0}
+.sp-group-head h2{font-size:24px;letter-spacing:-.4px}
+.sp-group-head p{color:var(--sp-muted);margin-top:4px}
+.sp-faqs{margin-top:16px;display:grid;gap:8px}
+.sp-faqs details{background:#fff;border:1px solid var(--sp-line);border-radius:14px;padding:0 18px}
+.sp-faqs summary{cursor:pointer;list-style:none;padding:15px 28px 15px 0;font-weight:650;position:relative}
+.sp-faqs summary::-webkit-details-marker{display:none}
+.sp-faqs summary::after{content:'+';position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;color:var(--sp-green)}
+.sp-faqs details[open] summary::after{content:'–'}
+.sp-faqs details p{padding:0 0 16px;color:#4b5563}
+.sp-links{margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sp-links a{display:flex;flex-direction:column;padding:16px 18px;border:1px solid var(--sp-line);border-radius:14px;background:#fff}
+.sp-links a:hover{border-color:var(--sp-green)}
+.sp-links span{color:var(--sp-muted);font-size:14px}
+.sp-footer{border-top:1px solid var(--sp-line);margin-top:30px;padding:22px 0;color:var(--sp-muted);font-size:13px}
+.sp-footer .sp-container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:640px){.sp-hero{padding-top:36px}.sp-contact,.sp-links{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.sp-card{transition:none}.sp-card:hover{transform:none}}
